@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Results and outputs
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+
+# Checkpoints and training artifacts
+*.pt
+*.pth
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+*.egg-info/

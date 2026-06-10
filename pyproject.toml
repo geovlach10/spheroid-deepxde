@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "spheroid-deepxde"
+version = "0.1.0"
+description = "PINN-based antibody transport modeling in tumor spheroids"
+requires-python = ">=3.9"
+
+dependencies = [
+    "deepxde",
+    "torch",
+    "numpy",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = [".."]
+include = ["spheroid_deepxde*"]
+
